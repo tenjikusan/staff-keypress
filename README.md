@@ -1,2 +1,3 @@
-# staff.host-redesign
-Three independently deployable design directions for Staff.host.
+# Staff · Keypress
+
+Standalone Staff website redesign preview for Keypress. This is a static website. Serve the repository root with index.html as the entry point. No build command, environment variables, or server are required. The email actions open drafts for review.
